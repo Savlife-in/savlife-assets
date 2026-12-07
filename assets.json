@@ -1,0 +1,41 @@
+{
+  "version": "1.0.0",
+  "repo": "Savlife-in/savlife-assets",
+  "branch": "main",
+  "heroes": {
+    "electrician": "heroes/hero-electrician.webp"
+  },
+  "galleries": {
+    "electrician": [
+      "galleries/electrician-1.webp",
+      "galleries/electrician-2.webp",
+      "galleries/electrician-3.webp"
+    ]
+  },
+  "electrician": {
+    "category": "Electrician",
+    "hero": "heroes/hero-electrician.webp",
+    "gallery": [
+      "galleries/electrician-1.webp",
+      "galleries/electrician-2.webp",
+      "galleries/electrician-3.webp"
+    ],
+    "keywords": [
+      "electrician",
+      "electriction",
+      "electritian",
+      "elactrician",
+      "bijli",
+      "bijlee",
+      "bijli wala",
+      "wiring",
+      "house wiring",
+      "switchboard",
+      "mcb",
+      "inverter",
+      "fan repair",
+      "light fitting"
+    ]
+  }
+
+}
